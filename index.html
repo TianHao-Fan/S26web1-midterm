@@ -4,10 +4,100 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Midterm: Giant Panda</title>
-
-    <link href="styles.css" rel="stylesheet">
+    <!-- use the link tag to attach the CSS file -->
+     <link href="styles.css" rel="stylesheet">
 </head>
+
 <body>
-    
+    <!-- this div contains all the HTML on the page, used to wrap the site -->
+    <div class="container">
+
+        <header>
+            <!-- this image is used as the large header image -->
+            <img src="images/标题.jpg" alt="Two giant pandas in a forest">
+
+            <div class="header-text">
+                <h1>Giant Panda</h1>
+                <p>A Symbol of Peace and Nature</p>
+            </div>
+        </header>
+
+        <nav>
+            <!-- navigation is organized in a list for easier styling -->
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">HABITAT</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <!-- article is a self-contained block of text -->
+            <article>
+                <h2>Life of a Giant Panda</h2>
+
+                <!-- this image will be floated in CSS so the text wraps around it -->
+                <img class="article-image" src="images/正文.jpg" alt="A giant panda sitting in a forest">
+
+                <p>
+                    Giant pandas are native to the mountain forests of China. They are known for their black and white fur, round faces, and gentle appearance. Most giant pandas spend many hours each day eating bamboo, which is their main food source.
+                </p>
+
+                <p>
+                    Although pandas look calm and playful, they face many challenges in the wild. Habitat loss and low birth rates have made conservation very important. Today, many organizations work to protect pandas and their natural environment.
+                </p>
+            </article>
+
+            <section>
+                <h2>Facts About Giant Pandas</h2>
+
+                <!-- ul is used because these facts do not need to be in a specific order -->
+                <ul class="facts">
+                    <li><strong>Scientific Name:</strong> Ailuropoda melanoleuca</li>
+                    <li><strong>Habitat:</strong> Mountain forests in China</li>
+                    <li><strong>Diet:</strong> Mostly bamboo</li>
+                    <li><strong>Lifespan:</strong> Around 20 years in the wild</li>
+                    <li><strong>Status:</strong> Vulnerable</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Contact to learn more</h2>
+
+                <!-- form lets users enter information into the site -->
+                <form action="#" method="get">
+
+                    <!-- each label uses for, matching the id of the input -->
+                    <label for="name">Your Name</label>
+                    <input id="name" type="text" name="name">
+
+                    <label for="email">Your Email</label>
+                    <input id="email" type="email" name="email">
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message"></textarea>
+
+                    <p>Would you like to visit the panda reserve?</p>
+
+                    <label for="yes">Yes</label>
+                    <input id="yes" type="radio" name="visit" value="yes">
+
+                    <label for="no">No</label>
+                    <input id="no" type="radio" name="visit" value="no">
+
+                    <label for="maybe">Maybe</label>
+                    <input id="maybe" type="radio" name="visit" value="maybe">
+
+                    <button type="submit">SEND</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <!-- &copy; creates the copyright symbol -->
+            <p>&copy; Giant Panda</p>
+        </footer>
+
+    </div>
 </body>
 </html>
