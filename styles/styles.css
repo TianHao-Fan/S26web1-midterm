@@ -46,3 +46,218 @@ table {
 	border-collapse: collapse;
 	border-spacing: 0;
 }
+
+/******************************
+       	 MAIN STYLES
+******************************/
+
+html {
+    font-size:10px;
+}
+
+body {
+    background:#d8e3cf;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#1f2e24;
+}
+
+.container {
+    width:80%;
+    max-width:1100px;
+    margin:0 auto;
+    background:#f8f7ef;
+}
+
+/******************************
+            HEADER
+******************************/
+
+header {
+    position:relative;
+    height:330px;
+    overflow:hidden;
+    background:#254336;
+}
+
+header img {
+    width:100%;
+    display:block;
+    margin-top:-220px;
+}
+
+.header-text{
+    position:absolute;
+    top:90px;
+    left:40px;
+    color:white;
+}
+
+h1 {
+    font-family:Georgia, "Times New Roman", serif;
+    font-size:6rem;
+    letter-spacing:4px;
+    margin-bottom:12px;
+    color:#b9ddb2;
+}
+
+header p {
+    font-size:2.1rem;
+    color:#eef9ea;
+}
+
+/******************************
+            NAVIGATION
+******************************/
+
+nav {
+    background:#254336;
+    text-align:center;
+}
+
+nav ul {
+    list-style:none;
+}
+
+nav li {
+    display:inline-block;
+}
+
+nav a {
+    display:block;
+    padding:18px 60px;
+    color:white;
+    text-decoration:none;
+    font-size:1.5rem;
+    letter-spacing:3px;
+}
+
+nav a:hover {
+    background:#7a9e7e;
+    color:#1f2e24;
+}
+
+/******************************
+            MAIN CONTENT
+******************************/
+
+main {
+    padding:35px;
+}
+
+/* these areas are separated like cards */
+article,
+section {
+    background:white;
+    padding:32px;
+    margin-bottom:35px;
+    border:1px solid #c8d0c4;
+    border-left:8px solid #7a9e7e;
+}
+
+h2 {
+    font-family:Georgia, "Times New Roman", serif;
+    font-size:3.5rem;
+    color:#163c2b;
+    margin-bottom:25px;
+    padding-bottom:12px;
+    border-bottom:3px solid #d8e3cf;
+}
+
+p {
+    font-size:1.7rem;
+    line-height:1.7;
+    margin-bottom:18px;
+}
+
+/* this image floats so the text wraps around it */
+.article-image {
+    width:300px;
+    float:left;
+    margin:0 30px 20px 0;
+    border:8px solid #d8e3cf;
+}
+
+/******************************
+            FACTS
+******************************/
+
+.facts {
+    clear:both;
+    background:#f6f8f4;
+    padding:20px 20px 20px 35px;
+    font-size:1.7rem;
+    line-height:1.8;
+    border-left:5px solid #4f765e;
+}
+
+.facts li {
+    margin-bottom:8px;
+}
+
+/******************************
+            FORM
+******************************/
+
+form {
+    background:#f6f8f4;
+    padding:25px;
+    border:1px solid #c8d0c4;
+}
+
+label {
+    display:block;
+    font-size:1.6rem;
+    margin-top:12px;
+    margin-bottom:5px;
+}
+
+input,
+textarea {
+    width:100%;
+    padding:10px;
+    border:1px solid #7a9e7e;
+    font-size:1.6rem;
+}
+
+textarea {
+    height:90px;
+}
+
+input[type="radio"] {
+    width:auto;
+    margin:0 6px 0 15px;
+}
+
+form p {
+    margin-top:15px;
+}
+
+button {
+    display:block;
+    margin-top:20px;
+    padding:12px 35px;
+    background:#254336;
+    color:white;
+    font-size:1.5rem;
+    letter-spacing:2px;
+    border:0;
+    cursor:pointer;
+}
+
+button:hover {
+    background:#7a9e7e;
+    color:#1f2e24;
+}
+
+/******************************
+            FOOTER
+******************************/
+
+footer {
+    clear:both;
+    background:#254336;
+    color:white;
+    text-align:right;
+    padding:22px 35px;
+    font-size:1.4rem;
+}
